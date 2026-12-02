@@ -1,17 +1,17 @@
 +++
 title = "Is today a good day to go to the beach in Chicago?"
 description = ""
-date = "2026-12-01"
+date = "2026-12-02"
 categories = ["Beach Day"]
 menu = "main"
 +++
 
 ![Thumbs Down](/images/thumbs-down.webp)
 
-**Forecast high:** 48°F  
-**Predicted water temp:** 56.8°F  
+**Forecast high:** 54°F  
+**Predicted water temp:** 58°F  
 
-Air temp too cool (48°F, need >80°F) and water temp too cool (56.8°F, need >70°F).
+Air temp too cool (54°F, need >80°F) and water temp too cool (58°F, need >70°F).
 
 ---
 
